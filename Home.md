@@ -1,4 +1,7 @@
-1.Desgaste e Deterioração: As ruas e calçadas podem estar desgastadas, com buracos, rachaduras e irregularidades, comprometendo a segurança e o conforto dos usuários.
+     
+
+Cabo Verde, uma pitoresca cidade situada no estado de Minas Gerais, enfrenta desafios significativos relacionados à infraestrutura urbana, especialmente no que diz respeito ao asfaltamento das ruas e à qualidade das calçadas. A falta de asfalto em diversas áreas da cidade tem comprometido a mobilidade e a segurança dos moradores, tornando o tráfego difícil e desconfortável, especialmente durante as épocas de chuva. Além disso, as calçadas deterioradas e mal conservadas não apenas afetam a estética urbana, mas também representam um risco para a segurança dos pedestres, incluindo crianças, idosos e pessoas com mobilidade reduzida. A ausência de manutenção adequada e a defasagem nas melhorias urbanas ressaltam a necessidade urgente de investimentos e ações governamentais para garantir que Cabo Verde possa oferecer uma infraestrutura condizente com as necessidades de sua população e propiciar um ambiente mais seguro e acessível para todos.
+                                                                                                                                                 1.Desgaste e Deterioração: As ruas e calçadas podem estar desgastadas, com buracos, rachaduras e irregularidades, comprometendo a segurança e o conforto dos usuários.
 
 2.Falta de Manutenção: A ausência de manutenção regular e a negligência na reparação de danos existentes podem agravar a situação, tornando os problemas mais graves ao longo do tempo.
 
