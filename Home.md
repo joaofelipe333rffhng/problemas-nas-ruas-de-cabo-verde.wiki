@@ -34,6 +34,12 @@ Fiscalização e Responsabilidade:
 Procurar financiamento através de programas governamentais, parcerias público-privadas e outros recursos para suportar as iniciativas de melhoria e manutenção.
 
 
+REQUISITOS FUNCIONAIS
+
+|ID     | DECRIÇÃO| ENTRADA      | SAIDA  |     
+| -------   |  -------| --------| --------|
+|  FR-01   |CADASTRO DO USUARIO| NOME , NUMERO , SENHA | CONTA DO USUARIO CRIADA |
+| ------    |  -------|---------------|---------------|
 
 
 
