@@ -46,7 +46,7 @@ REQUISITOS NÃO FUNCIONAIS
 
 |ID    |TIPO | DESCRIÇÃO |
 |------| ----------|----------|
-|FR-01 | DESEMPENHO|TEMPO DE RESPOSTA|
+|FR-01 | DESEMPENHO| 1 SEGUNDO |
 |------| ----------|-----------------|
 
 
