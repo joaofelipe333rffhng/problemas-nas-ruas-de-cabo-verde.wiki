@@ -43,7 +43,8 @@ REQUISITOS FUNCIONAIS
 
 
 REQUISITOS NÃO FUNCIONAIS 
-|ID    |CATEGORIA | DESCRIÇÃO |
+
+|ID    |TIPO | DESCRIÇÃO |
 |------| ----------|----------|
 |FR-01 | DESEMPENHO|TEMPO DE RESPOSTA|
 |------| ----------|-----------------|
