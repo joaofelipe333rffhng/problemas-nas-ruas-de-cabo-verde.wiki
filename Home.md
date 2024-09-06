@@ -39,7 +39,7 @@ REQUISITOS FUNCIONAIS
 |ID     | DECRIÇÃO| ENTRADA      | SAIDA  |     
 | -------   |  -------| --------| --------|
 |  FR-01   |CADASTRO DO USUARIO| NOME , NUMERO , SENHA | CONTA DO USUARIO CRIADA |
-| ------    |  -------|---------------|---------------|
+| FR-02   |  DENUNCIA|FAZER DENUNCIA|DENUNCIA CONCLUIDA|
 
 
 REQUISITOS NÃO FUNCIONAIS 
